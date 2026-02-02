@@ -1,0 +1,4 @@
+FastAPI ->      Servidor WEB.
+SQLAlchemy ->   Hablar con la base de datos.
+Uvicorn ->      Ejecutar FastAPI.
+Pydantic ->     Validar los datos.
